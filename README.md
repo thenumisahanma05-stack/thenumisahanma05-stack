@@ -28,7 +28,19 @@
 
 | Qualification | Institution | Status |
 |---|---|---|
-| BSc  | YOUR UNIVERSITY | Ongoing |
-| G.C.E. Advanced Level | YOUR SCHOOL | Completed 
+| BSc(Hons) Computer Science | LNBTI Japanese IT University | Ongoing |
+| G.C.E. Ordinary Level | Christ Church Girls' College | Completed 
+---
+<!-- TECHNICAL SKILLS -->
+## 💻 Technical Skills
+
+### Programming Languages
+- C Programming
+- HTML
+
+### Tools & Technologies
+- Arduino IDE
+
+
 
 
