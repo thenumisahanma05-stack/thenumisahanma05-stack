@@ -37,6 +37,9 @@
 ### Programming Languages
 - C Programming
 - HTML
+ <p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,c,php,js" />
+</p
 
 ### Tools & Technologies
 - Arduino IDE
