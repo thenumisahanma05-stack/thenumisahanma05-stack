@@ -1,16 +1,34 @@
-## Hi there 👋
+<img width="1536" height="464" src="<img width="1024" height="853" alt="image" src="https://github.com/user-attachments/assets/708fe88b-e11e-4bbc-a090-ff115a818313" />
+">
+<br>
 
-<!--
-**thenumisahanma05-stack/thenumisahanma05-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hi, I'm Thenumi Sahanma
+#### Cyber Security enthusiast | Technology lover | Always learning new things.
 
-Here are some ideas to get you started:
+<!-- ABOUT ME -->
+## 🙋‍♂️ About Me
+👋 Hi, I'm Thenumi!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 I'm an IT undergraduate student at LNBTI Japanese University.
+
+💻 I'm passionate about Technology and always excited to learn new things.
+
+🔐 Interested in Cyber Security, Ethical Hacking, and Information Security.
+
+🌐 Currently learning Programming, Networking, and Computer Systems.
+
+🚀 I enjoy exploring new technologies, developing my skills, and challenging myself.
+
+🌱 Always learning, growing, and building my future in IT!
+
+✨ "Dream big, learn more, and keep growing!"
+---
+<!-- EDUCATION -->
+## 🎓 Education
+
+| Qualification | Institution | Status |
+|---|---|---|
+| BSc  | YOUR UNIVERSITY | Ongoing |
+| G.C.E. Advanced Level | YOUR SCHOOL | Completed 
+
+
